@@ -41,6 +41,7 @@ const mainLinks = [
     ],
   },
   { href: '/cases', label: 'Clinical Cases' },
+  { href: '/practice', label: 'Practice' }, // <-- НОВИЙ ПУНКТ
 ]
 
 export function Navigation() {
