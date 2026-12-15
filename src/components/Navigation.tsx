@@ -38,10 +38,18 @@ const mainLinks = [
       { href: '/bridges/physics', label: 'Physics' },
       { href: '/bridges/tesla', label: 'Tesla Method' },
       { href: '/bridges/cabala', label: 'Cabala' },
+      { href: '/bridges/consciousness', label: 'Consciousness' }, // <-- ДОДАНО
     ],
   },
   { href: '/cases', label: 'Clinical Cases' },
-  { href: '/practice', label: 'Practice' }, // <-- НОВИЙ ПУНКТ
+  {
+    label: 'Practice',
+    href: '/practice',
+    subLinks: [
+      { href: '/practice', label: 'Overview' },
+      { href: '/practice/communication', label: 'Communication' }, // <-- ДОДАНО
+    ],
+  },
 ]
 
 export function Navigation() {
