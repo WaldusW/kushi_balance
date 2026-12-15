@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  /* Налаштування шрифтів, які підтягуються з layout.tsx */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
+  
+  /* Кастомні кольори для преміального дизайну */
+  --color-brand-bg: #f9f8f6;
+  --color-brand-beige: #f4f1ea;
+  --color-brand-text: #3a3a35;
+  --color-brand-olive: #7a8c6d;
+  --color-brand-olive-dark: #687a5b;
+}
+
+@layer base {
+  /* Базові стилі для всього тіла документа */
+  body {
+    @apply bg-[#f9f8f6] text-[#3a3a35] antialiased;
+  }
+
+  /* Плавна прокрутка для якірних посилань */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Виділення тексту в оливковий колір при фокусі або виділенні */
+  ::selection {
+    @apply bg-[#7a8c6d]/30 text-[#3a3a35];
+  }
+
+  /* Стилізація скролбару (для браузерів Webkit) */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-[#f4f1ea];
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-[#7a8c6d]/50 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-[#7a8c6d];
+  }
+}

@@ -1,0 +1,422 @@
+import { ClaimCard } from '@/components/ClaimCard'
+import { MethodologyNote } from '@/components/MethodologyNote'
+import Link from 'next/link'
+
+# Клінічні випадки: Схід і Захід
+
+<div className="bg-blue-50 border-l-4 border-blue-400 p-4 my-6 text-sm rounded-r text-blue-900">
+  <p className="font-semibold mb-2">Для медичних фахівців</p>
+  <p>
+    Нижче наведено 30 клінічних сценаріїв. Кожен випадок показує, як концепція Інь-Ян (та ТКМ) може бути перекладена мовою сучасної патофізіології. Це <strong>не заміна діагностиці</strong>, а інструмент для розуміння пацієнта та комунікації.
+  </p>
+</div>
+
+<MethodologyNote />
+
+## 1. Травлення (Шлунково-кишковий тракт)
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 1: Хронічне здуття та втома після їжі (Фу-орган, Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Пацієнт скаржиться на здуття, важкість у животі та сонливість після обіду.</p>
+    <p><strong>ТКМ:</strong> «Слабкість Селезінки та Шлунка» (дефіцит Ян). Шлунок не може «перетравити» їжу.</p>
+    <p><strong>Фізіологія:</strong> Уповільнена моторика ШКТ, можлива гіпохлоргідрія (низька кислотність) або дисбактеріоз.</p>
+    <p><strong>Порада:</strong> Зменшити об'єм порцій. Додати зігріваючі спеції (імбир) для стимуляції моторики. Розглянути тести на SIBO.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 2: Печія та сухість у роті (Цзан-орган, Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Постійна печія, відчуття голоду, сухість у роті, дратівливість.</p>
+    <p><strong>ТКМ:</strong> «Спека в Шлунку» (надлишок Ян). Вогонь висушує рідини (Інь).</p>
+    <p><strong>Фізіологія:</strong> Гіперацидність, ГЕРХ (гастроезофагеальний рефлюкс).</p>
+    <p><strong>Порада:</strong> Уникати гострого, смаженого, алкоголю. Розглянути інгібітори протонної помпи (ІПП) за потреби. Збільшити споживання води та слизистих продуктів (льон).</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 3: Хронічний запор у літньої людини (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Твердий, сухий стілець, відсутність позивів до дефекації.</p>
+    <p><strong>ТКМ:</strong> «Сухість кишечника» через дефіцит Інь (крові та рідин).</p>
+    <p><strong>Фізіологія:</strong> Зневоднення, атонія кишечника, зниження перистальтики.</p>
+    <p><strong>Порада:</strong> Гідратація, розчинна клітковина (псиліум), м'які олії (оливкова). Уникати агресивних проносних.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 4: Діарея внаслідок стресу (Ян/Інь дисбаланс)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Раптовий рідкий стілець перед іспитом або важливою зустріччю.</p>
+    <p><strong>ТКМ:</strong> «Печінка атакує Селезінку». Стрес (Ян Печінки) порушує травлення (Інь Селезінки).</p>
+    <p><strong>Фізіологія:</strong> Синдром подразненого кишечника (СПК), гіпермоторика під впливом кортизолу та адреналіну.</p>
+    <p><strong>Порада:</strong> Дихальні практики для активації парасимпатики (діафрагмальне дихання). Розглянути пробіотики.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 5: Афтозний стоматит (виразки в роті)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Часті болючі виразки в роті, особливо під час стресу.</p>
+    <p><strong>ТКМ:</strong> «Вогонь Серця» або «Спека Шлунку» піднімається вгору.</p>
+    <p><strong>Фізіологія:</strong> Дефіцит вітаміну B12, заліза або імунна реакція на стрес.</p>
+    <p><strong>Порада:</strong> Перевірити рівень B12/феритину. Уникати кислої та гострої їжі під час загострення.</p>
+  </div>
+</details>
+
+## 2. Психіка та Сон
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 6: Безсоння з частими пробудженнями (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Людина прокидається о 3-4 ранку і не може заснути.</p>
+    <p><strong>ТКМ:</strong> Дисбаланс меридіана Печінки або Легенів. Дефіцит Інь не «охолоджує» розум.</p>
+    <p><strong>Фізіологія:</strong> Підвищений кортизол, гіперактивація симпатичної системи, зниження мелатоніну.</p>
+    <p><strong>Порада:</strong> Когнітивно-поведінкова терапія безсоння (КПТ-І). Уникати екранів за 2 години до сну. Медитація.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 7: Тривожність та серцебиття (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Постійне відчуття тривоги, «камінь на душі», прискорене серцебиття.</p>
+    <p><strong>ТКМ:</strong> «Нестача крові Серця» або «Флегма, що заплутує розум».</p>
+    <p><strong>Фізіологія:</strong> Генералізований тривожний розлад (ГТР), підвищений симпатичний тонус.</p>
+    <p><strong>Порада:</strong> Дихальні вправи (4-7-8), магній, розгляд КПТ або медикаментозної терапії.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 8: Хронічна втома та апатія (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Постійна слабкість, бажання спати вдень, відсутність мотивації.</p>
+    <p><strong>ТКМ:</strong> «Дефіцит Ян Нирок» або «Дефіцит Ці Селезінки».</p>
+    <p><strong>Фізіологія:</strong> Гіпотиреоз, анемія, хронічна втома, надниркова виснаженість.</p>
+    <p><strong>Порада:</strong> Перевірити TSH, феритин, вітамін D. Легка фізична активність для стимуляції мітохондрій.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 9: Панічні атаки (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Раптовий страх, нестача повітря, пітливість, тремтіння.</p>
+    <p><strong>ТКМ:</strong> «Вогонь Печінки» або «Раптовий викид Ян».</p>
+    <p><strong>Фізіологія:</strong> Викид адреналіну, гіпервентиляція, панічний розлад.</p>
+    <p><strong>Порада:</strong> Заспокоїти дихання (видих довший за вдих). Когнітивна реструктуризація.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 10: «Туман у голові» (Brain Fog)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Важко концентруватися, забудькуватість, відчуття «ватної голови».</p>
+    <p><strong>ТКМ:</strong> «Застій Ці Печінки» або «Накопичення Флегми».</p>
+    <p><strong>Фізіологія:</strong> Нейрозапалення, інсулінорезистентність мозку, хронічний стрес.</p>
+    <p><strong>Порада:</strong> Стабілізація рівня цукру в крові (менше простих вуглеводів), сон, фізичні вправи.</p>
+  </div>
+</details>
+
+## 3. Серцево-судинна система
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 11: Гіпертонія взимку (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Підвищення тиску в холодну пору року, головний біль.</p>
+    <p><strong>ТКМ:</strong> «Підйом Ян Печінки» через звуження судин.</p>
+    <p><strong>Фізіологія:</strong> Вазоконстрикція (звуження судин) через холод, підвищення периферичного опору.</p>
+    <p><strong>Порада:</strong> Моніторинг тиску взимку, корекція дози антигіпертензивних препаратів.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 12: Холодні кінцівки (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Руки й ноги постійно холодні, навіть у теплі.</p>
+    <p><strong>ТКМ:</strong> «Дефіцит Ян» або «Застій Ці та Крові».</p>
+    <p><strong>Фізіологія:</strong> Поганий периферичний кровообіг, синдром Рейно, гіпотиреоз.</p>
+    <p><strong>Порада:</strong> Перевірити функцію щитоподібної залози. Фізична активність для покращення кровообігу.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 13: Серцебиття після їжі (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Прискорене серцебиття після великого прийому їжі.</p>
+    <p><strong>ТКМ:</strong> «Вогонь Шлунку» впливає на Серце.</p>
+    <p><strong>Фізіологія:</strong> Постпрандіальна гіпотензія, відтік крові до ШКТ.</p>
+    <p><strong>Порада:</strong> Дрібні порції, уникання важкої їжі.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 14: Варикозне розширення вен (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Важкість у ногах, видимі вени, набряки ввечері.</p>
+    <p><strong>ТКМ:</strong> «Застій Ці та Крові», «Опущення Ці».</p>
+    <p><strong>Фізіологія:</strong> Венозна недостатність, слабкість клапанів.</p>
+    <p><strong>Порада:</strong> Компресійний трикотаж, підняття ніг, вправи для литкових м'язів.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 15: Припливи (менопауза)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Раптове відчуття жару, пітливість, безсоння.</p>
+    <p><strong>ТКМ:</strong> «Дефіцит Інь Нирок» (втрата охолоджуючої субстанції).</p>
+    <p><strong>Фізіологія:</strong> Зниження естрогену, порушення терморегуляції в гіпоталамусі.</p>
+    <p><strong>Порада:</strong> Фітоестрогени, дихальні практики, за потреби — гормональна терапія.</p>
+  </div>
+</details>
+
+## 4. Опорно-руховий апарат
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 16: Хронічний біль у попереку (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Тупий, ниючий біль у нижній частині спини, що посилюється від холоду.</p>
+    <p><strong>ТКМ:</strong> «Дефіцит Ян Нирок» або «Холод і Вологість у попереку».</p>
+    <p><strong>Фізіологія:</strong> Дегенерація дисків, м'язовий спазм, поперековий остеохондроз.</p>
+    <p><strong>Порада:</strong> Зігріваючі компреси, вправи на зміцнення кору (м'язів живота та спини).</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 17: Ревматоїдний артрит (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Ранкова скутість, набряк та біль у дрібних суглобах.</p>
+    <p><strong>ТКМ:</strong> «Синдром Бі (Заблокований Вітер-Вологість-Холод)» або «Спека в суглобах».</p>
+    <p><strong>Фізіологія:</strong> Аутоімунне запалення, активація цитокінів (TNF-α, IL-6).</p>
+    <p><strong>Порада:</strong> Протизапальна терапія (НПЗЗ, біологічні препарати). Антиоксидантна дієта.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 18: Синдром карпального каналу (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Оніміння пальців, біль у зап'ясті (часто у офісних працівників).</p>
+    <p><strong>ТКМ:</strong> «Застій Ці та Крові» через сидячий спосіб життя.</p>
+    <p><strong>Фізіологія:</strong> Компресія серединного нерва.</p>
+    <p><strong>Порада:</strong> Ергономіка робочого місця, розтяжка зап'ясть, шини.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 19: Остеопороз (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Часті переломи, біль у кістках, зменшення зросту.</p>
+    <p><strong>ТКМ:</strong> «Виснаження Есенції Нирок» (Нирки керують кістками).</p>
+    <p><strong>Фізіологія:</strong> Дефіцит кальцію, вітаміну D, зниження щільності кісткової тканини.</p>
+    <p><strong>Порада:</strong> Силові тренування, добавки кальцію та D3, бісефосфонати за показами.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 20: Міофасціальний біль (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Гострі «тригерні точки» в м'язах шиї або спини.</p>
+    <p><strong>ТКМ:</strong> «Застій Ці Печінки» (Печінка керує м'язами).</p>
+    <p><strong>Фізіологія:</strong> М'язові вузлики, локальна ішемія, спазм.</p>
+    <p><strong>Порада:</strong> Масаж, акупунктура (доказова для болю), розтяжка.</p>
+  </div>
+</details>
+
+## 5. Шкіра та Респіраторна система
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 21: Акне (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Запалені прищі, жирна шкіра, особливо в підлітків.</p>
+    <p><strong>ТКМ:</strong> «Спека та Вологість у Шлунку та Легенях».</p>
+    <p><strong>Фізіологія:</strong> Гіперандрогенія, надмірна продукція себуму, бактерія C. acnes.</p>
+    <p><strong>Порада:</strong> Обмеження цукру та молока. Місцеві ретиноїди, бензоїл пероксид.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 22: Екзема та сухість шкіри (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Свербіж, лущення, сухі ділянки шкіри.</p>
+    <p><strong>ТКМ:</strong> «Сухість Крові» (дефіцит Інь не зволожує шкіру).</p>
+    <p><strong>Фізіологія:</strong> Порушення шкірного бар'єру, атопічний дерматит.</p>
+    <p><strong>Порада:</strong> Емолієнти (зволожуючі креми), омега-3, уникання агресивних мийних засобів.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 23: Хронічний кашель (Інь)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Сухий кашель, що турбує вночі, особливо після вірусної інфекції.</p>
+    <p><strong>ТКМ:</strong> «Сухість Легенів» (дефіцит Інь Легенів).</p>
+    <p><strong>Фізіологія:</strong> Постінфекційна гіперреактивність бронхів, подразнення слизової.</p>
+    <p><strong>Порада:</strong> Зволоження повітря, мед, теплі трав'яні чаї (чебрець).</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 24: Сезонна алергія (Вітер)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Чхання, свербіж очей, нежить навесні.</p>
+    <p><strong>ТКМ:</strong> «Вітер-Жар» або «Зовнішній Вітер» атакує Легені.</p>
+    <p><strong>Фізіологія:</strong> ІgE-опосередкована алергічна реакція на пилок.</p>
+    <p><strong>Порада:</strong> Антигістамінні, назальні кортикостероїди, уникання алергенів.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 25: Хронічна закладеність носа (Флегма)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Постійна закладеність, густий слиз.</p>
+    <p><strong>ТКМ:</strong> «Флегма» (Dampness), що накопичується в голові.</p>
+    <p><strong>Фізіологія:</strong> Хронічний синусит, поліпи, алергія.</p>
+    <p><strong>Порада:</strong> Промивання носа сольовим розчином, обмеження молочних продуктів (якщо є непереносимість).</p>
+  </div>
+</details>
+
+## 6. Інші важливі стани
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 26: Головний біль напруги (Застій)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Стискаючий біль у скронях, відчуття «обруча» на голові.</p>
+    <p><strong>ТКМ:</strong> «Застій Ці Печінки» через стрес.</p>
+    <p><strong>Фізіологія:</strong> Напруга м'язів шиї та голови, стрес.</p>
+    <p><strong>Порада:</strong> Масаж шиї, магній, управління стресом.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 27: Мігрень (Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Пульсуючий біль з однієї сторони, нудота, світлобоязнь.</p>
+    <p><strong>ТКМ:</strong> «Підйом Ян Печінки» або «Вогонь Жовчного міхура».</p>
+    <p><strong>Фізіологія:</strong> Нейроваскулярне запалення, розширення судин мозку.</p>
+    <p><strong>Порада:</strong> Триптани, уникання тригерів (сир, вино, стрес), акупунктура (доказова для профілактики).</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 28: Цистит (Вологість-Спека)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Часте болюче сечовипускання, печіння.</p>
+    <p><strong>ТКМ:</strong> «Вологість-Спека в Сечовому міхурі».</p>
+    <p><strong>Фізіологія:</strong> Інфекція сечовивідних шляхів (ІСШ), частіше E. coli.</p>
+    <p><strong>Порада:</strong> Антибіотики за потреби, гідратація, журавлина (профілактика).</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 29: Гіпергідроз (надмірне потовиділення)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Постійно вологі долоні та стопи, пітливість.</p>
+    <p><strong>ТКМ:</strong> «Дефіцит Ці» (Ці не утримує рідини) або «Спека Шлунку».</p>
+    <p><strong>Фізіологія:</strong> Гіперактивність симпатичної нервової системи.</p>
+    <p><strong>Порада:</strong> Антиперспіранти на основі алюмінію, ботулінотерапія (для тяжких випадків), релаксація.</p>
+  </div>
+</details>
+
+<details className="group border border-gray-200 rounded-lg mb-4 bg-white">
+  <summary className="flex cursor-pointer items-center justify-between p-4 font-medium text-gray-900 hover:bg-gray-50">
+    Випадок 30: Синдром хронічної втоми (Інь/Ян)
+    <span className="transition group-open:rotate-180">▼</span>
+  </summary>
+  <div className="p-4 border-t border-gray-200 text-sm text-gray-700 space-y-2">
+    <p><strong>Скарга:</strong> Виснаження після мінімальних зусиль, «туман у голові», біль у м'язах.</p>
+    <p><strong>ТКМ:</strong> «Виснаження Нирок та Селезінки», глибокий дефіцит Інь та Ян.</p>
+    <p><strong>Фізіологія:</strong> Мітохондріальна дисфункція, нейрозапалення, порушення обміну речовин.</p>
+    <p><strong>Порада:</strong> Pace management (управління темпом життя), мінімальні фізичні навантаження, дієта з низьким глікемічним індексом.</p>
+  </div>
+</details>
+
+<br />
+
+<Link href="/bridges/physiology" className="inline-block mt-8 px-4 py-2 bg-[#7a8c6d] text-white rounded hover:bg-[#687a5b] transition-colors font-medium">
+  ← Повернутися до Фізіології
+</Link>
