@@ -19,7 +19,7 @@ const sourceSerif = Source_Serif_4({
 export const metadata: Metadata = {
   title: 'The Balance Lab — Yin–Yang as a Language of Regulation',
   description:
-    'Міждисциплінарна лабораторія для лікарів: інь-ян як мова регуляції, підкріплена сучасними доказами.',
+    'Простір для балансу тіла, розуму та духу. Поєднання давніх традицій (інь-ян, Куші, ТКМ) із сучасною наукою. Для всіх, хто шукає глибшого розуміння здоров’я.',
 }
 
 export const viewport: Viewport = {
@@ -45,8 +45,7 @@ export default function RootLayout({
         <footer className="bg-[#ece8df] border-t border-gray-300 mt-auto">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 text-xs text-[#6b6b63] flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
             <p>
-              © {new Date().getFullYear()} The Balance Lab. Для медичних
-              фахівців. Не є медичною порадою.
+              © {new Date().getFullYear()} The Balance Lab. Освітній та культурний контент. Не є медичною порадою.
             </p>
           </div>
         </footer>

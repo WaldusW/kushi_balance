@@ -3,6 +3,7 @@ import { MethodologyNote } from '@/components/MethodologyNote'
 import { DailyEnergyTable } from '@/components/DailyEnergyTable'
 import { ProductivityTable } from '@/components/ProductivityTable'
 import { PhysicianDayTable } from '@/components/PhysicianDayTable'
+import { FoodFiveElementsTable } from '@/components/FoodFiveElementsTable'
 import Link from 'next/link'
 
 # П'ять трансформацій: ритм дня
@@ -23,12 +24,18 @@ import Link from 'next/link'
 
 <PhysicianDayTable />
 
+## 4. Харчування за п'ятьма трансформаціями
+
+Куші вважав, що їжа — це не лише калорії та нутрієнти, а й **енергія**, яка має відповідати сезону та руху енергії в тілі. Він радив не дотримуватися жорстких правил, а **додавати трохи** відповідного смаку, не виключаючи інші.
+
+<FoodFiveElementsTable />
+
 <ClaimCard
-  claim="Кожна частина дня має свій напрямок енергії (ранок — вгору, полудень — розширення, вечір — збирання, ніч — плавання)"
-  modernEquivalent="Циркадні ритми; хронобіологія (Нобелівська премія 2017)"
+  claim="Їжа має відповідати сезону та руху енергії: навесні — трохи більше кислого, влітку — гіркого, восени — гострого, взимку — солоного"
+  modernEquivalent="Сезонне харчування; середземноморська дієта; принцип різноманітності"
   evidence="moderate"
-  source="Дослідження циркадних ритмів; Kushi (1984)"
-  clinicalRelevance="Пояснює, чому активність і відпочинок мають відповідати часу доби"
+  source="Kushi, 'The Five Transformations' (1984); дослідження сезонного харчування"
+  clinicalRelevance="Підтримує принцип різноманітного та сезонного раціону, але не замінює дієтологічну консультацію"
 />
 
 <Link href="/kushi" className="inline-block mt-8 px-4 py-2 bg-[#7a8c6d] text-white rounded hover:bg-[#687a5b] transition-colors font-medium">

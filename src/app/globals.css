@@ -1,11 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  /* Налаштування шрифтів, які підтягуються з layout.tsx */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
-  
-  /* Кастомні кольори для преміального дизайну */
   --color-brand-bg: #f9f8f6;
   --color-brand-beige: #f4f1ea;
   --color-brand-text: #3a3a35;
@@ -14,22 +11,27 @@
 }
 
 @layer base {
-  /* Базові стилі для всього тіла документа */
   body {
     @apply bg-[#f9f8f6] text-[#3a3a35] antialiased;
+    letter-spacing: 0.01em;
   }
 
-  /* Плавна прокрутка для якірних посилань */
   html {
     scroll-behavior: smooth;
   }
 
-  /* Виділення тексту в оливковий колір при фокусі або виділенні */
+  h1, h2, h3 {
+    @apply font-serif tracking-tight;
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+
   ::selection {
     @apply bg-[#7a8c6d]/30 text-[#3a3a35];
   }
 
-  /* Стилізація скролбару (для браузерів Webkit) */
   ::-webkit-scrollbar {
     width: 8px;
   }
