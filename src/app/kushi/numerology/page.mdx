@@ -1,14 +1,18 @@
 import { ClaimCard } from '@/components/ClaimCard'
 import { MethodologyNote } from '@/components/MethodologyNote'
+import { NumerologyTable } from '@/components/NumerologyTable'
 import Link from 'next/link'
 
 # Нумерологія: Куші та Кабала
 
 <div className="bg-amber-50 border-l-4 border-amber-400 p-4 my-6 text-sm rounded-r text-amber-900">
-  <p className="font-semibold mb-2">Культурний контекст</p>
-  <p>
+
+  <div className="font-semibold mb-2">Культурний контекст</div>
+
+  <div>
     Ні система Мічіо Куші, ні кабалістична гематрія <strong>не мають наукового підтвердження</strong>. Ми порівнюємо їх як <strong>культурні та філософські моделі</strong>, які людство використовувало для розуміння себе. Це не медичні інструменти.
-  </p>
+  </div>
+
 </div>
 
 <MethodologyNote />
@@ -47,46 +51,7 @@ import Link from 'next/link'
 
 ## 3. Ключові відмінності
 
-Тут наведено порівняння двох систем:
-
-<div className="overflow-x-auto my-8">
-  <table className="w-full text-left border-collapse text-sm">
-    <thead>
-      <tr className="bg-gray-50 border-b-2 border-gray-300">
-        <th className="p-3 font-semibold text-gray-900">Аспект</th>
-        <th className="p-3 font-semibold text-gray-900">Система Куші (Ло Шу)</th>
-        <th className="p-3 font-semibold text-gray-900">Кабалістична гематрія</th>
-      </tr>
-    </thead>
-    <tbody className="divide-y divide-gray-200">
-      <tr>
-        <td className="p-3 font-medium">Джерело</td>
-        <td className="p-3">Китайська філософія (Іцзін)</td>
-        <td className="p-3">Єврейська містика (Кабала)</td>
-      </tr>
-      <tr>
-        <td className="p-3 font-medium">Одиниця</td>
-        <td className="p-3">Рік народження (цифри)</td>
-        <td className="p-3">Літери єврейського алфавіту</td>
-      </tr>
-      <tr>
-        <td className="p-3 font-medium">Мета</td>
-        <td className="p-3">Класифікація характеру (9 типів)</td>
-        <td className="p-3">Тлумачення текстів, пошук символічних зв'язків</td>
-      </tr>
-      <tr>
-        <td className="p-3 font-medium">Число 9</td>
-        <td className="p-3">Один із 9 архетипів (Вогонь)</td>
-        <td className="p-3">Символ досконалості, істини, Бога</td>
-      </tr>
-      <tr>
-        <td className="p-3 font-medium">Науковий статус</td>
-        <td className="p-3">Не підтверджено (культурна модель)</td>
-        <td className="p-3">Не підтверджено (релігійна/містична модель)</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+<NumerologyTable />
 
 ## 4. Інші системи
 
@@ -102,6 +67,6 @@ import Link from 'next/link'
 
 Для лікаря важливо розуміти, що **жодна з цих систем не замінює наукову діагностику**. Але як інструмент для розуміння пацієнта та побудови довіри — вони можуть бути корисними.
 
-<Link href="/kushi/personality" className="inline-block mt-6 px-4 py-2 bg-blue-50 text-blue-900 border border-blue-200 rounded hover:bg-blue-100 transition-colors font-medium">
+<Link href="/kushi/personality" className="inline-block mt-8 px-4 py-2 bg-[#7a8c6d] text-white rounded hover:bg-[#687a5b] transition-colors font-medium">
   ← Повернутися до 9 типів особистості
 </Link>

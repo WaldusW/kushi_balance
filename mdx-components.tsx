@@ -3,7 +3,6 @@ import type { MDXComponents } from 'mdx/types'
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
     ...components,
-    // Стилі для заголовків H1 (Головний заголовок сторінки)
     h1: ({ children, ...props }) => (
       <h1
         {...props}
@@ -12,7 +11,6 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         {children}
       </h1>
     ),
-    // Стилі для заголовків H2 (Розділи)
     h2: ({ children, ...props }) => (
       <h2
         {...props}
@@ -21,7 +19,6 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         {children}
       </h2>
     ),
-    // Стилі для заголовків H3 (Підрозділи)
     h3: ({ children, ...props }) => (
       <h3
         {...props}
@@ -30,16 +27,11 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         {children}
       </h3>
     ),
-    // Стилі для параграфів
     p: ({ children, ...props }) => (
-      <p
-        {...props}
-        className="text-gray-700 leading-relaxed mb-6 text-lg"
-      >
+      <div {...props} className="text-gray-700 leading-relaxed mb-6 text-lg">
         {children}
-      </p>
+      </div>
     ),
-    // Стилі для списків
     ul: ({ children, ...props }) => (
       <ul
         {...props}
@@ -56,7 +48,6 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         {children}
       </ol>
     ),
-    // Стилі для цитат (як у лекціях)
     blockquote: ({ children, ...props }) => (
       <blockquote
         {...props}
@@ -65,7 +56,6 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         {children}
       </blockquote>
     ),
-    // Стилі для таблиць (якщо вони використовуються в MDX)
     table: ({ children, ...props }) => (
       <div className="overflow-x-auto my-8">
         <table {...props} className="w-full text-left border-collapse text-sm">
