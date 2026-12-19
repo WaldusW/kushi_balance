@@ -26,6 +26,7 @@ const mainLinks = [
       { href: '/kushi/destiny', label: 'Destiny' },
       { href: '/kushi/delusion', label: 'Delusion' },
       { href: '/kushi/stories', label: 'Stories' },
+      { href: '/kushi/five-transformations', label: 'Five Transformations' },
     ],
   },
   { href: '/classical', label: 'Classical' },

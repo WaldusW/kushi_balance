@@ -1,0 +1,36 @@
+import { ClaimCard } from '@/components/ClaimCard'
+import { MethodologyNote } from '@/components/MethodologyNote'
+import { DailyEnergyTable } from '@/components/DailyEnergyTable'
+import { ProductivityTable } from '@/components/ProductivityTable'
+import { PhysicianDayTable } from '@/components/PhysicianDayTable'
+import Link from 'next/link'
+
+# П'ять трансформацій: ритм дня
+
+<MethodologyNote />
+
+Мічіо Куші наполягав, що дерево, вогонь, земля, метал і вода — це не «елементи», а **п'ять рухів енергії**. Вони змінюються протягом дня, і кожен час доби має свій характер.
+
+## 1. Енергія протягом дня
+
+<DailyEnergyTable />
+
+## 2. Продуктивність і бізнес-рішення
+
+<ProductivityTable />
+
+## 3. Робочий день лікаря та розмови з пацієнтами
+
+<PhysicianDayTable />
+
+<ClaimCard
+  claim="Кожна частина дня має свій напрямок енергії (ранок — вгору, полудень — розширення, вечір — збирання, ніч — плавання)"
+  modernEquivalent="Циркадні ритми; хронобіологія (Нобелівська премія 2017)"
+  evidence="moderate"
+  source="Дослідження циркадних ритмів; Kushi (1984)"
+  clinicalRelevance="Пояснює, чому активність і відпочинок мають відповідати часу доби"
+/>
+
+<Link href="/kushi" className="inline-block mt-8 px-4 py-2 bg-[#7a8c6d] text-white rounded hover:bg-[#687a5b] transition-colors font-medium">
+  ← Повернутися до Kushi Framework
+</Link>
