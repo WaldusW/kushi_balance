@@ -64,6 +64,7 @@ const mainLinks: NavItem[] = [
       { href: '/practice', label: 'Overview' },
       { href: '/practice/communication', label: 'Communication' },
       { href: '/practice/mindfulness', label: 'Mindfulness' },
+      { href: '/practice/non-thinking', label: 'Non-Thinking' },
     ],
   },
   {
