@@ -1,6 +1,7 @@
 import { ClaimCard } from '@/components/ClaimCard'
 import { MethodologyNote } from '@/components/MethodologyNote'
 import Link from 'next/link'
+import { AnimalTest } from '@/components/AnimalTest'
 
 # Тваринні рівні: хто насправді керує вашим розумом?
 
@@ -209,3 +210,13 @@ import Link from 'next/link'
 <Link href="/kushi" className="inline-block mt-8 px-4 py-2 bg-[#7a8c6d] text-white rounded hover:bg-[#687a5b] transition-colors font-medium">
   ← Повернутися до Kushi Framework
 </Link>
+
+## 7. Інтерактивний тест: яка тварина живе у вас?
+
+Пройдіть 12 коротких питань, щоб побачити, яка «тварина» домінує у ваших реакціях.
+
+<AnimalTest />
+
+<div className="text-sm text-gray-600 mt-4">
+  * Це рефлексивна вправа на основі метафори Куші, а не клінічний діагностичний інструмент.
+</div>
