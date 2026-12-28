@@ -49,6 +49,7 @@ const mainLinks: NavItem[] = [
       { href: '/bridges/tesla', label: 'Tesla Method' },
       { href: '/bridges/cabala', label: 'Cabala' },
       { href: '/bridges/consciousness', label: 'Consciousness' },
+       { href: '/bridges/pure-o', label: 'Pure O' },
     ],
   },
   {
