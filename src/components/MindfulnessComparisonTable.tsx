@@ -7,7 +7,7 @@ export function MindfulnessComparisonTable() {
             <th className="p-3 font-semibold text-emerald-900 w-1/5">Вимір</th>
             <th className="p-3 font-semibold text-emerald-900">Куші</th>
             <th className="p-3 font-semibold text-emerald-900">Західний бізнес</th>
-            <th className="p-3 font-semibold text-emerald-900">Азійський бізнес (Японія/Корея/Китай)</th>
+            <th className="p-3 font-semibold text-emerald-900">Азійський бізнес</th>
           </tr>
         </thead>
         <tbody className="divide-y divide-gray-200">
@@ -46,6 +46,49 @@ export function MindfulnessComparisonTable() {
             <td className="p-3 text-gray-700">Метафізичний, не науковий</td>
             <td className="p-3 text-gray-700">«Опіум для середнього класу», комерціалізація</td>
             <td className="p-3 text-gray-700">Може бути жорстким, патерналістським</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+export function BuddhistAnxietyTable() {
+  return (
+    <div className="overflow-x-auto -mx-4 sm:mx-0 px-4 sm:px-0 my-8">
+      <table className="min-w-[800px] w-full text-left border-collapse text-sm">
+        <thead>
+          <tr className="bg-indigo-50 border-b-2 border-indigo-300">
+            <th className="p-3 font-semibold text-indigo-900 w-1/4">Крок</th>
+            <th className="p-3 font-semibold text-indigo-900">Буддійський підхід</th>
+            <th className="p-3 font-semibold text-indigo-900">Сучасна психологія</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-gray-200">
+          <tr>
+            <td className="p-3 font-medium">1. Визнання</td>
+            <td className="p-3 text-gray-700">«Мій розум має тривожні думки. Це спільна людська реакція»</td>
+            <td className="p-3 text-gray-700">Психоедукація; нормалізація симптомів; прийняття (ACT)</td>
+          </tr>
+          <tr>
+            <td className="p-3 font-medium">2. Спостереження</td>
+            <td className="p-3 text-gray-700">Спостерігати думки, не судячи; «небо і хмари»</td>
+            <td className="p-3 text-gray-700">Когнітивна децентрація; майндфулнес; метакогніція</td>
+          </tr>
+          <tr>
+            <td className="p-3 font-medium">3. Аналіз</td>
+            <td className="p-3 text-gray-700">«Що зробило мене тривожним? Чи є реальна загроза?»</td>
+            <td className="p-3 text-gray-700">Когнітивна реструктуризація (КПТ); переоцінка</td>
+          </tr>
+          <tr>
+            <td className="p-3 font-medium">4. Повернення до теперішнього</td>
+            <td className="p-3 text-gray-700">«Що я зараз думаю? Які мої думки?»</td>
+            <td className="p-3 text-gray-700">Майндфулнес; усвідомленість теперішнього моменту</td>
+          </tr>
+          <tr>
+            <td className="p-3 font-medium">5. Співчуття до себе</td>
+            <td className="p-3 text-gray-700">«Я роблю все, що можу. Я не мушу бути досконалим»</td>
+            <td className="p-3 text-gray-700">Self-compassion (Neff); зниження перфекціонізму</td>
           </tr>
         </tbody>
       </table>
