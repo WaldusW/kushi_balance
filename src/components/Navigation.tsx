@@ -71,6 +71,7 @@ const mainLinks: NavItem[] = [
       { href: '/practice/purpose-after-50', label: 'Purpose After 50' },
       { href: '/practice/strategy', label: 'Strategy' },
       { href: '/practice/qigong', label: 'Qigong' },
+      { href: '/practice/timing', label: 'Timing' },
     ],
   },
   {
