@@ -37,6 +37,7 @@ const mainLinks: NavItem[] = [
       { href: '/kushi/five-transformations', label: 'Five Transformations' },
       { href: '/kushi/money', label: 'Money & Ethics' },
       { href: '/kushi/animal-mind', label: 'Animal Mind' },
+      { href: '/kushi/disease', label: 'Disease' },
     ],
   },
   {
